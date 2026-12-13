@@ -1,3 +1,7 @@
+
+
+
+
 <p align="center">
   <img src="assets/banner.png" width="100%">
 </p>
@@ -41,7 +45,7 @@ Server owners and authorized administrators can create and customize their own q
 
 ### Administration Demonstration
 
-[▶ Watch the administration showcase](assets/admin-showcase.mp4)
+[[▶ Watch the administration showcase](https://github.com/user-attachments/assets/5043d622-bfbf-42cb-a8da-ff0de03886b5)]
 
 ## ⚙️ Compatibility
 
